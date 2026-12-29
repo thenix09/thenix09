@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX - Jatin, IIIT Allahabad"/></p>
 
-<h2 align="center">Building intelligent systems. Solving difficult problems.</h2>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Building+intelligent+systems.;IIIT+Allahabad+Undergraduate.;Exploring+AI+%26+Backend+Engineering.;Solving+problems%2C+one+line+at+a+time." alt="Animated developer introduction"/>
+</p>
 
 <p align="center">Hey, I'm <b>Jatin</b>, an Information Technology undergraduate at IIIT Allahabad.<br/>I enjoy backend engineering, competitive programming, applied AI and building products that solve real problems.</p>
 
