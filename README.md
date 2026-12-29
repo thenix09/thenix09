@@ -49,15 +49,8 @@
 ## Competitive Programming
 
 <p align="center">
-<a href="https://leetcode.com/u/JatinIIITA/">
-<img src="https://leetcard.jacoblin.cool/JatinIIITA?theme=dark&font=Fira%20Code&ext=contest" width="95%" alt="LeetCode statistics"/>
-</a>
-</p>
-
-<p align="center">
-<a href="https://codeforces.com/profile/Thenix">
-<img src="https://codeforces-readme-stats.vercel.app/api/card?username=Thenix&theme=tokyonight" width="95%" alt="Codeforces statistics"/>
-</a>
+<a href="https://leetcode.com/u/JatinIIITA/"><img src="https://leetcard.jacoblin.cool/JatinIIITA?theme=dark&font=Fira%20Code&ext=contest" width="48%" alt="LeetCode statistics"/></a>
+<a href="https://codeforces.com/profile/Thenix"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=Thenix&theme=tokyonight" width="48%" alt="Codeforces statistics"/></a>
 </p>
 
 ## Activity
