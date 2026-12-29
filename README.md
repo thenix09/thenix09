@@ -19,16 +19,29 @@
 
 <img src="https://skillicons.dev/icons?i=cpp,python,go,js,ts&theme=dark"/>
 
-**Frontend**
+**Frontend & Backend**
 
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,nodejs,fastapi&theme=dark"/>
 
-**Backend & Tools**
+**AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=fastapi,git,github,vscode&theme=dark"/>
+<img src="https://img.shields.io/badge/MediaPipe-1a1228?style=for-the-badge&logoColor=b49aff"/>
+<img src="https://img.shields.io/badge/scikit--learn-1a1228?style=for-the-badge&logo=scikitlearn&logoColor=b49aff"/>
+<img src="https://img.shields.io/badge/NumPy-1a1228?style=for-the-badge&logo=numpy&logoColor=b49aff"/>
+<img src="https://img.shields.io/badge/ONNX_Runtime-1a1228?style=for-the-badge&logoColor=b49aff"/>
+
+**Databases & Deployment**
+
+<img src="https://skillicons.dev/icons?i=sqlite,docker,vercel&theme=dark"/>
+
+<img src="https://img.shields.io/badge/SQLAlchemy-1a1228?style=flat-square&logoColor=b49aff"/>
+<img src="https://img.shields.io/badge/Render-1a1228?style=flat-square&logo=render&logoColor=b49aff"/>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
-
 
 ## Selected work
 
@@ -47,11 +60,16 @@
 </tr>
 </table>
 
-## Activity
+## GitHub Stats & Activity
 
 <p align="center"><a href="https://github.com/thenix09"><img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard - past year contributions"/></a></p>
 
 <p align="center"><sub>Updated daily from GitHub's public contribution data.</sub></p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thenix09&bg_color=080610&color=b49aff&line=a78bfa&point=f5f0ff&area=true&area_color=6842ad&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+</p>
+
 
 <p align="center"><img src="assets/signal.svg" width="100%" alt="TheniX - Jatin, IIIT Allahabad"/></p>
 
