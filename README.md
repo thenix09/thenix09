@@ -47,14 +47,6 @@
 </tr>
 </table>
 
-## Problem Solving
-
-<p align="center">
-<a href="https://leetcode.com/u/JatinIIITA/">
-<img src="https://leetcard.jacoblin.cool/JatinIIITA?theme=dark&font=Fira%20Code" width="48%" alt="LeetCode statistics"/>
-</a>
-</p>
-
 ## Activity
 
 <p align="center"><a href="https://github.com/thenix09"><img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard - past year contributions"/></a></p>
