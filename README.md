@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX — Jatin, IIIT Allahabad. Software engineering, AI and open source."/></p>
+﻿<p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX â€” Jatin, IIIT Allahabad. Software engineering, AI and open source."/></p>
 
 <h2 align="center">Building intelligent systems. Solving difficult problems.</h2>
 
@@ -17,21 +17,26 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/thenix09/portaltab"><img src="assets/portaltab.svg" alt="PortalTab — cross-window physics sandbox" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/thenix09/SIGN_BRIDGE"><img src="assets/signbridge.svg" alt="SignBridge — real-time ASL communication platform" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/thenix09/SIGN_BRIDGE"><img src="assets/signbridge.svg" width="100%" alt="SignBridge"/></a></td>
+<td width="50%"><a href="https://github.com/thenix09/portaltab"><img src="assets/portaltab.svg" width="100%" alt="PortalTab"/></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/thenix09/Tartarus"><img src="assets/tartarus.svg" alt="Tartarus — open-source steganalysis contributions" width="100%"/></a></td>
-<td width="50%"><a href="https://github.com/thenix09/DisasterLens"><img src="assets/disasterlens.svg" alt="DisasterLens — open-source flood mapping contributions" width="100%"/></a></td>
+<td width="50%"><a href="https://github.com/thenix09/cadencelock"><img src="assets/cadencelock.svg" width="100%" alt="CadenceLock"/></a></td>
+<td width="50%"><a href="https://github.com/thenix09/pixelreplay"><img src="assets/pixelreplay.svg" width="100%" alt="PixelReplay"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/thenix09/logstream-50k"><img src="assets/logstream-50k.svg" width="100%" alt="LogStream 50K"/></a></td>
+<td width="50%"><a href="https://github.com/thenix09/gatecraft"><img src="assets/gatecraft.svg" width="100%" alt="GateCraft"/></a></td>
 </tr>
 </table>
 
 ## Activity
 
-<p align="center"><a href="https://github.com/thenix09"><img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard — past year contribution metrics and animated calendar"/></a></p>
+<p align="center"><a href="https://github.com/thenix09"><img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard â€” past year contribution metrics and animated calendar"/></a></p>
 
 <p align="center"><sub>Updated daily from GitHub's public contribution data.</sub></p>
 
 <p align="center"><img src="assets/signal.svg" width="100%" alt="TheniX signal"/></p>
 
 <p align="center"><b>Build something worth using.</b></p>
+
