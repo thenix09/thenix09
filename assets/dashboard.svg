@@ -4,19 +4,19 @@
 <rect x="28" y="49" width="231" height="82" rx="8" fill="#191919" stroke="#383838"/>
 <text x="41" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#bdbdbd">CONTRIBUTIONS</text>
 <text x="41" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f5f5">290</text>
-<path d="M41 118h46" stroke="#a0a0a0" stroke-width="2"/>
+<path d="M41 118h46" stroke="#78c7e5" stroke-width="2"/>
 <rect x="265" y="49" width="231" height="82" rx="8" fill="#191919" stroke="#383838"/>
 <text x="278" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#bdbdbd">COMMITS</text>
 <text x="278" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f5f5">178</text>
-<path d="M278 118h46" stroke="#a0a0a0" stroke-width="2"/>
+<path d="M278 118h46" stroke="#78c7e5" stroke-width="2"/>
 <rect x="502" y="49" width="231" height="82" rx="8" fill="#191919" stroke="#383838"/>
 <text x="515" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#bdbdbd">PULL REQUESTS</text>
 <text x="515" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f5f5">80</text>
-<path d="M515 118h46" stroke="#a0a0a0" stroke-width="2"/>
+<path d="M515 118h46" stroke="#78c7e5" stroke-width="2"/>
 <rect x="739" y="49" width="231" height="82" rx="8" fill="#191919" stroke="#383838"/>
 <text x="752" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#bdbdbd">PR REVIEWS</text>
 <text x="752" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f5f5">0</text>
-<path d="M752 118h46" stroke="#a0a0a0" stroke-width="2"/>
+<path d="M752 118h46" stroke="#78c7e5" stroke-width="2"/>
 <rect x="29.00" y="160" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2025-12-28: 0 contributions</title></rect>
 <rect x="29.00" y="178" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2025-12-29: 0 contributions</title></rect>
 <rect x="29.00" y="196" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2025-12-30: 0 contributions</title></rect>
@@ -333,7 +333,7 @@
 <rect x="796.80" y="250" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2026-11-06: 0 contributions</title></rect>
 <rect x="796.80" y="268" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-11-07: 9 contributions</title></rect>
 <rect x="814.25" y="160" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2026-11-08: 0 contributions</title></rect>
-<rect x="814.25" y="178" width="13.5" height="13.5" rx="2.5" fill="#808080"><title>2026-11-09: 18 contributions</title></rect>
+<rect x="814.25" y="178" width="13.5" height="13.5" rx="2.5" fill="#476b7a"><title>2026-11-09: 18 contributions</title></rect>
 <rect x="814.25" y="196" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-11-10: 8 contributions</title></rect>
 <rect x="814.25" y="214" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-11-11: 5 contributions</title></rect>
 <rect x="814.25" y="232" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2026-11-12: 0 contributions</title></rect>
@@ -367,10 +367,10 @@
 <rect x="884.05" y="232" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2026-12-10: 0 contributions</title></rect>
 <rect x="884.05" y="250" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2026-12-11: 0 contributions</title></rect>
 <rect x="884.05" y="268" width="13.5" height="13.5" rx="2.5" fill="#222222"><title>2026-12-12: 0 contributions</title></rect>
-<rect x="901.50" y="160" width="13.5" height="13.5" rx="2.5" fill="#a0a0a0"><title>2026-12-13: 50 contributions</title></rect>
-<rect x="901.50" y="178" width="13.5" height="13.5" rx="2.5" fill="#e1e1e1"><title>2026-12-14: 52 contributions</title></rect>
+<rect x="901.50" y="160" width="13.5" height="13.5" rx="2.5" fill="#78c7e5"><title>2026-12-13: 50 contributions</title></rect>
+<rect x="901.50" y="178" width="13.5" height="13.5" rx="2.5" fill="#bde8f7"><title>2026-12-14: 52 contributions</title></rect>
 <rect x="901.50" y="196" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-12-15: 2 contributions</title></rect>
-<rect x="901.50" y="214" width="13.5" height="13.5" rx="2.5" fill="#808080"><title>2026-12-16: 31 contributions</title></rect>
+<rect x="901.50" y="214" width="13.5" height="13.5" rx="2.5" fill="#476b7a"><title>2026-12-16: 31 contributions</title></rect>
 <rect x="901.50" y="232" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-12-17: 12 contributions</title></rect>
 <rect x="901.50" y="250" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-12-18: 2 contributions</title></rect>
 <rect x="901.50" y="268" width="13.5" height="13.5" rx="2.5" fill="#484848"><title>2026-12-19: 17 contributions</title></rect>
@@ -388,7 +388,7 @@
 <text x="28" y="307" font-family="monospace" font-size="11" fill="#adadad">PUBLIC CONTRIBUTIONS · LOWER TO HIGHER INTENSITY</text>
 <rect x="880" y="296" width="13" height="13" rx="2" fill="#222222"/>
 <rect x="898" y="296" width="13" height="13" rx="2" fill="#484848"/>
-<rect x="916" y="296" width="13" height="13" rx="2" fill="#808080"/>
-<rect x="934" y="296" width="13" height="13" rx="2" fill="#a0a0a0"/>
-<rect x="952" y="296" width="13" height="13" rx="2" fill="#e1e1e1"/>
+<rect x="916" y="296" width="13" height="13" rx="2" fill="#476b7a"/>
+<rect x="934" y="296" width="13" height="13" rx="2" fill="#78c7e5"/>
+<rect x="952" y="296" width="13" height="13" rx="2" fill="#bde8f7"/>
 </svg>

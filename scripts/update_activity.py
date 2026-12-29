@@ -54,9 +54,9 @@ def render(data):
             f'<rect x="{x}" y="49" width="231" height="82" rx="8" fill="#191919" stroke="#383838"/>',
             f'<text x="{x+13}" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#bdbdbd">{label}</text>',
             f'<text x="{x+13}" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f5f5">{value:,}</text>',
-            f'<path d="M{x+13} 118h46" stroke="#a0a0a0" stroke-width="2"/>',
+            f'<path d="M{x+13} 118h46" stroke="#78c7e5" stroke-width="2"/>',
         ])
-    palette = ["#222222", "#484848", "#808080", "#a0a0a0", "#e1e1e1"]
+    palette = ["#222222", "#484848", "#476b7a", "#78c7e5", "#bde8f7"]
     max_count = max((day["contributionCount"] for w in weeks for day in w["contributionDays"]), default=1) or 1
     for i,week in enumerate(weeks):
         for day in week["contributionDays"]:

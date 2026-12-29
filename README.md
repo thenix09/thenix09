@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX - Jatin, IIIT Allahabad"/></p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=888888&center=true&vCenter=true&width=650&height=45&lines=Hey%2C+I%27m+Jatin+%28TheniX%29.;IT+Undergrad+at+IIIT+Allahabad.;AI+%26+Software+Engineering.;Building.+Learning.+Innovating." alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=78C7E5&center=true&vCenter=true&width=650&height=45&lines=Hey%2C+I%27m+Jatin+%28TheniX%29.;IT+Undergrad+at+IIIT+Allahabad.;AI+%26+Software+Engineering.;Building.+Learning.+Innovating." alt="Animated developer introduction"/>
 </p>
 
 <p align="center">Hey, I'm <b>Jatin</b>, an Information Technology undergraduate at IIIT Allahabad.<br/>I enjoy backend engineering, competitive programming, applied AI and building products that solve real problems.</p>
@@ -67,7 +67,7 @@
 <p align="center"><sub>Updated daily from GitHub's public contribution data.</sub></p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thenix09&bg_color=080808&color=bdbdbd&line=d6d6d6&point=f5f5f5&area=true&area_color=808080&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thenix09&bg_color=080808&color=bdbdbd&line=78c7e5&point=f5f5f5&area=true&area_color=476b7a&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 </p>
 
 
