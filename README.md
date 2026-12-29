@@ -1,14 +1,14 @@
 <p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX - Jatin, IIIT Allahabad"/></p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Hey%2C+I%27m+Jatin+%28TheniX%29.;IT+Undergrad+at+IIIT+Allahabad.;AI+%26+Software+Engineering.;Building.+Learning.+Innovating." alt="Animated developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=888888&center=true&vCenter=true&width=650&height=45&lines=Hey%2C+I%27m+Jatin+%28TheniX%29.;IT+Undergrad+at+IIIT+Allahabad.;AI+%26+Software+Engineering.;Building.+Learning.+Innovating." alt="Animated developer introduction"/>
 </p>
 
 <p align="center">Hey, I'm <b>Jatin</b>, an Information Technology undergraduate at IIIT Allahabad.<br/>I enjoy backend engineering, competitive programming, applied AI and building products that solve real problems.</p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/jatin-54190b36b/"><img src="https://img.shields.io/badge/LinkedIn-1a1228?style=for-the-badge&logo=linkedin&logoColor=b49aff"/></a>
-<a href="https://leetcode.com/u/JatinIIITA/"><img src="https://img.shields.io/badge/LeetCode-1a1228?style=for-the-badge&logo=leetcode&logoColor=b49aff"/></a>
+<a href="https://www.linkedin.com/in/jatin-54190b36b/"><img src="https://img.shields.io/badge/LinkedIn-191919?style=for-the-badge&logo=linkedin&logoColor=bdbdbd"/></a>
+<a href="https://leetcode.com/u/JatinIIITA/"><img src="https://img.shields.io/badge/LeetCode-191919?style=for-the-badge&logo=leetcode&logoColor=bdbdbd"/></a>
 </p>
 
 ## Tech Arsenal
@@ -25,17 +25,17 @@
 
 **AI & Machine Learning**
 
-<img src="https://img.shields.io/badge/MediaPipe-1a1228?style=for-the-badge&logoColor=b49aff"/>
-<img src="https://img.shields.io/badge/scikit--learn-1a1228?style=for-the-badge&logo=scikitlearn&logoColor=b49aff"/>
-<img src="https://img.shields.io/badge/NumPy-1a1228?style=for-the-badge&logo=numpy&logoColor=b49aff"/>
-<img src="https://img.shields.io/badge/ONNX_Runtime-1a1228?style=for-the-badge&logoColor=b49aff"/>
+<img src="https://img.shields.io/badge/MediaPipe-191919?style=for-the-badge&logoColor=bdbdbd"/>
+<img src="https://img.shields.io/badge/scikit--learn-191919?style=for-the-badge&logo=scikitlearn&logoColor=bdbdbd"/>
+<img src="https://img.shields.io/badge/NumPy-191919?style=for-the-badge&logo=numpy&logoColor=bdbdbd"/>
+<img src="https://img.shields.io/badge/ONNX_Runtime-191919?style=for-the-badge&logoColor=bdbdbd"/>
 
 **Databases & Deployment**
 
 <img src="https://skillicons.dev/icons?i=sqlite,docker,vercel&theme=dark"/>
 
-<img src="https://img.shields.io/badge/SQLAlchemy-1a1228?style=flat-square&logoColor=b49aff"/>
-<img src="https://img.shields.io/badge/Render-1a1228?style=flat-square&logo=render&logoColor=b49aff"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-191919?style=flat-square&logoColor=bdbdbd"/>
+<img src="https://img.shields.io/badge/Render-191919?style=flat-square&logo=render&logoColor=bdbdbd"/>
 
 **Development Tools**
 
@@ -67,7 +67,7 @@
 <p align="center"><sub>Updated daily from GitHub's public contribution data.</sub></p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thenix09&bg_color=080610&color=b49aff&line=a78bfa&point=f5f0ff&area=true&area_color=6842ad&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thenix09&bg_color=080808&color=bdbdbd&line=d6d6d6&point=f5f5f5&area=true&area_color=808080&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 </p>
 
 

@@ -46,17 +46,17 @@ def render(data):
         ("PR REVIEWS", data["totalPullRequestReviewContributions"]),
     ]
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="325" viewBox="0 0 1000 325" role="img" aria-label="GitHub activity over the past year">',
-           '<rect x=".5" y=".5" width="999" height="324" rx="14" fill="#080610" stroke="#4b326b"/>',
-           '<text x="28" y="34" font-family="monospace" font-size="13" letter-spacing="3" fill="#b49aff">GITHUB / PAST YEAR</text>']
+           '<rect x=".5" y=".5" width="999" height="324" rx="14" fill="#080808" stroke="#4a4a4a"/>',
+           '<text x="28" y="34" font-family="monospace" font-size="13" letter-spacing="3" fill="#bdbdbd">GITHUB / PAST YEAR</text>']
     for i,(label,value) in enumerate(values):
         x = 28 + 237*i
         svg.extend([
-            f'<rect x="{x}" y="49" width="231" height="82" rx="8" fill="#1a1228" stroke="#39284f"/>',
-            f'<text x="{x+13}" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#c2b1dc">{label}</text>',
-            f'<text x="{x+13}" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f0ff">{value:,}</text>',
-            f'<path d="M{x+13} 118h46" stroke="#8b5cf6" stroke-width="2"/>',
+            f'<rect x="{x}" y="49" width="231" height="82" rx="8" fill="#191919" stroke="#383838"/>',
+            f'<text x="{x+13}" y="72" font-family="monospace" font-size="10" letter-spacing="1" fill="#bdbdbd">{label}</text>',
+            f'<text x="{x+13}" y="109" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#f5f5f5">{value:,}</text>',
+            f'<path d="M{x+13} 118h46" stroke="#a0a0a0" stroke-width="2"/>',
         ])
-    palette = ["#21192c", "#38245b", "#6842ad", "#8b5cf6", "#c4b5fd"]
+    palette = ["#222222", "#484848", "#808080", "#a0a0a0", "#e1e1e1"]
     max_count = max((day["contributionCount"] for w in weeks for day in w["contributionDays"]), default=1) or 1
     for i,week in enumerate(weeks):
         for day in week["contributionDays"]:
@@ -67,8 +67,8 @@ def render(data):
             x,y = 29 + i*17.45, 160 + row*18
             svg.append(f'<rect x="{x:.2f}" y="{y}" width="13.5" height="13.5" rx="2.5" fill="{palette[level]}"><title>{date}: {n} contributions</title></rect>')
     svg.extend([
-        '<path d="M29 151V286" stroke="#b49aff" stroke-width="2" opacity=".65"><animateTransform attributeName="transform" type="translate" values="0 0;934 0;0 0" dur="11s" repeatCount="indefinite"/></path>',
-        '<text x="28" y="307" font-family="monospace" font-size="11" fill="#b0a0c8">PUBLIC CONTRIBUTIONS · LOWER TO HIGHER INTENSITY</text>',
+        '<path d="M29 151V286" stroke="#bdbdbd" stroke-width="2" opacity=".65"><animateTransform attributeName="transform" type="translate" values="0 0;934 0;0 0" dur="11s" repeatCount="indefinite"/></path>',
+        '<text x="28" y="307" font-family="monospace" font-size="11" fill="#adadad">PUBLIC CONTRIBUTIONS · LOWER TO HIGHER INTENSITY</text>',
     ])
     for i,color in enumerate(palette):
         svg.append(f'<rect x="{880+i*18}" y="296" width="13" height="13" rx="2" fill="{color}"/>')
