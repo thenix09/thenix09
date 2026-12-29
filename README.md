@@ -5,13 +5,29 @@
 <p align="center">Hey, I'm <b>Jatin</b>, an Information Technology undergraduate at IIIT Allahabad.<br/>I enjoy backend engineering, competitive programming, applied AI and building products that solve real problems.</p>
 
 <p align="center">
- <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1a1228?style=flat-square&logo=cplusplus&logoColor=b49aff"/>
- <img alt="Python" src="https://img.shields.io/badge/Python-1a1228?style=flat-square&logo=python&logoColor=b49aff"/>
- <img alt="Go" src="https://img.shields.io/badge/Go-1a1228?style=flat-square&logo=go&logoColor=b49aff"/>
- <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1228?style=flat-square&logo=javascript&logoColor=b49aff"/>
- <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1a1228?style=flat-square&logo=typescript&logoColor=b49aff"/>
- <img alt="Git" src="https://img.shields.io/badge/Git-1a1228?style=flat-square&logo=git&logoColor=b49aff"/>
+<a href="https://www.linkedin.com/in/jatin-54190b36b/"><img src="https://img.shields.io/badge/LinkedIn-1a1228?style=for-the-badge&logo=linkedin&logoColor=b49aff"/></a>
+<a href="https://leetcode.com/u/JatinIIITA/"><img src="https://img.shields.io/badge/LeetCode-1a1228?style=for-the-badge&logo=leetcode&logoColor=b49aff"/></a>
+<a href="https://codeforces.com/profile/Thenix"><img src="https://img.shields.io/badge/Codeforces-1a1228?style=for-the-badge&logo=codeforces&logoColor=b49aff"/></a>
 </p>
+
+## Tech Arsenal
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,python,go,js,ts&theme=dark"/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
+
+**Backend & Tools**
+
+<img src="https://skillicons.dev/icons?i=fastapi,git,github,vscode&theme=dark"/>
+
+</div>
+
 
 ## Selected work
 
@@ -29,6 +45,20 @@
 <td width="50%"><a href="https://github.com/thenix09/gatecraft"><img src="assets/gatecraft.svg" width="100%" alt="GateCraft"/></a></td>
 </tr>
 </table>
+
+## Competitive Programming
+
+<p align="center">
+<a href="https://leetcode.com/u/JatinIIITA/">
+<img src="https://leetcard.jacoblin.cool/JatinIIITA?theme=dark&font=Fira%20Code&ext=contest" width="95%" alt="LeetCode statistics"/>
+</a>
+</p>
+
+<p align="center">
+<a href="https://codeforces.com/profile/Thenix">
+<img src="https://codeforces-readme-stats.vercel.app/api/card?username=Thenix&theme=tokyonight" width="95%" alt="Codeforces statistics"/>
+</a>
+</p>
 
 ## Activity
 
