@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX â€” Jatin, IIIT Allahabad. Software engineering, AI and open source."/></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="TheniX - Jatin, IIIT Allahabad"/></p>
 
 <h2 align="center">Building intelligent systems. Solving difficult problems.</h2>
 
@@ -32,11 +32,11 @@
 
 ## Activity
 
-<p align="center"><a href="https://github.com/thenix09"><img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard â€” past year contribution metrics and animated calendar"/></a></p>
+<p align="center"><a href="https://github.com/thenix09"><img src="assets/dashboard.svg" width="100%" alt="GitHub activity dashboard - past year contributions"/></a></p>
 
 <p align="center"><sub>Updated daily from GitHub's public contribution data.</sub></p>
 
-<p align="center"><img src="assets/signal.svg" width="100%" alt="TheniX signal"/></p>
+<p align="center"><img src="assets/signal.svg" width="100%" alt="TheniX - Jatin, IIIT Allahabad"/></p>
 
 <p align="center"><b>Build something worth using.</b></p>
 
