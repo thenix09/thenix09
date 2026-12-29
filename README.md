@@ -9,7 +9,6 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/jatin-54190b36b/"><img src="https://img.shields.io/badge/LinkedIn-1a1228?style=for-the-badge&logo=linkedin&logoColor=b49aff"/></a>
 <a href="https://leetcode.com/u/JatinIIITA/"><img src="https://img.shields.io/badge/LeetCode-1a1228?style=for-the-badge&logo=leetcode&logoColor=b49aff"/></a>
-<a href="https://codeforces.com/profile/Thenix"><img src="https://img.shields.io/badge/Codeforces-1a1228?style=for-the-badge&logo=codeforces&logoColor=b49aff"/></a>
 </p>
 
 ## Tech Arsenal
@@ -48,11 +47,12 @@
 </tr>
 </table>
 
-## Competitive Programming
+## Problem Solving
 
 <p align="center">
-<a href="https://leetcode.com/u/JatinIIITA/"><img src="https://leetcard.jacoblin.cool/JatinIIITA?theme=dark&font=Fira%20Code&ext=contest" width="48%" alt="LeetCode statistics"/></a>
-<a href="https://codeforces.com/profile/Thenix"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=Thenix&theme=tokyonight" width="48%" alt="Codeforces statistics"/></a>
+<a href="https://leetcode.com/u/JatinIIITA/">
+<img src="https://leetcard.jacoblin.cool/JatinIIITA?theme=dark&font=Fira%20Code" width="48%" alt="LeetCode statistics"/>
+</a>
 </p>
 
 ## Activity
