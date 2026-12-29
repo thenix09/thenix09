@@ -5,12 +5,12 @@
 <p align="center">Hey, I'm <b>Jatin</b>, an Information Technology undergraduate at IIIT Allahabad.<br/>I enjoy backend engineering, competitive programming, applied AI and building products that solve real problems.</p>
 
 <p align="center">
- <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-16090d?style=flat-square&logo=cplusplus&logoColor=ff6473"/>
- <img alt="Python" src="https://img.shields.io/badge/Python-16090d?style=flat-square&logo=python&logoColor=ff6473"/>
- <img alt="Go" src="https://img.shields.io/badge/Go-16090d?style=flat-square&logo=go&logoColor=ff6473"/>
- <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-16090d?style=flat-square&logo=javascript&logoColor=ff6473"/>
- <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-16090d?style=flat-square&logo=typescript&logoColor=ff6473"/>
- <img alt="Git" src="https://img.shields.io/badge/Git-16090d?style=flat-square&logo=git&logoColor=ff6473"/>
+ <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1a1228?style=flat-square&logo=cplusplus&logoColor=b49aff"/>
+ <img alt="Python" src="https://img.shields.io/badge/Python-1a1228?style=flat-square&logo=python&logoColor=b49aff"/>
+ <img alt="Go" src="https://img.shields.io/badge/Go-1a1228?style=flat-square&logo=go&logoColor=b49aff"/>
+ <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1228?style=flat-square&logo=javascript&logoColor=b49aff"/>
+ <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1a1228?style=flat-square&logo=typescript&logoColor=b49aff"/>
+ <img alt="Git" src="https://img.shields.io/badge/Git-1a1228?style=flat-square&logo=git&logoColor=b49aff"/>
 </p>
 
 ## Selected work
